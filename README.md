@@ -32,8 +32,7 @@ Final-year **BEng Electronics and Computer Engineering** student at the **Univer
 | [Engineering Assistant](https://github.com/mortadha-rupani/Engineering-Assistant) | Menu-driven electronics calculator | C |
 | [Washing Machine Control Panel](https://github.com/mortadha-rupani/Integrated-System-Design) | Breadboard control panel simulating wash cycles | C++, STM32L476RG |
 | [Group Game Project](https://github.com/mortadha-rupani/Embedded-System-Group-12-Project) | Two-player sports games on one board (team project) | C, STM32L476RG |
-| [Audio_Visualiser_Circuit](https://github.com/mortadha-rupani/Audio-Visualiser-Circuit) | 3-band analogue audio visualiser PCB, with amplification, frequency filtering, transistor LED drivers and ±12 V power regulation, through to assembly and a
-functional demonstration.  | KiCad |
+| [Audio_Visualiser_Circuit](https://github.com/mortadha-rupani/Audio-Visualiser-Circuit) | 3-band analogue audio visualiser PCB, with amplification, frequency filtering, transistor LED drivers and ±12 V power regulation | KiCad |
 
 ## Education
 **University of Leeds**, BEng Electronics and Computer Engineering (2024 to 2027). Year 2 average: 73%.
