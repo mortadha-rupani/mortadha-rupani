@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
 
 <a href="https://github.com/mortadha-rupani">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=314CB0&center=true&vCenter=true&width=620&lines=Embedded+firmware+%7C+PCB+design+%7C+FPGA;High-voltage+wiring+for+Formula+Student+EV;Building+hardware+that+works+on+the+bench" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=314CB0&center=true&vCenter=true&width=620&lines=Embedded+firmware+%7C+PCB+design+%7C+FPGA;Building+hardware+that+works+on+the+bench" alt="Typing animation">
 </a>
 
 <br>
