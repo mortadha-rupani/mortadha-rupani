@@ -48,7 +48,7 @@ I'm a final-year electronics and computer engineering student who likes taking a
 
 ## 🚀 Featured Projects
 
-### 🎛️ [3-Band Analogue Audio Visualiser PCB](https://github.com/mortadha-rupani/Audio-Visualiser-Circuit)
+### 🎛️ [3-Band Analogue Audio Visualiser PCB](https://github.com/mortadha-rupani/Audio_Visualiser_Circuit)
 | | |
 |---|---|
 | **What** | A fully analogue audio visualiser: three active filters split the signal into bass, mid and treble, each driving an LED through a transistor |
