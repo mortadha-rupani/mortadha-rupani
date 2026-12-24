@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20%26%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
 
 <a href="https://github.com/mortadha-rupani">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=314CB0&center=true&vCenter=true&width=620&lines=Embedded+firmware+%7C+PCB+design+%7C+FPGA;High-voltage+wiring+for+Formula+Student+EV;Building+hardware+that+works+on+the+bench" alt="Typing animation">
@@ -30,8 +30,8 @@ I'm a final-year electronics and computer engineering student who likes taking a
 
 ## 🎯 Open To
 
-![Graduate roles](https://img.shields.io/badge/Graduate_roles-Electronics_&_Embedded-314CB0?style=flat-square)
-![Electrical](https://img.shields.io/badge/Graduate_roles-Electrical_&_Power-2EA44F?style=flat-square)
+![Graduate roles](https://img.shields.io/badge/Graduate_roles-Electronics_and_Embedded-314CB0?style=flat-square)
+![Electrical](https://img.shields.io/badge/Graduate_roles-Electrical_and_Power-2EA44F?style=flat-square)
 ![From](https://img.shields.io/badge/Available-From_summer_2027-orange?style=flat-square)
 
 ## 🛠️ Tech Stack
