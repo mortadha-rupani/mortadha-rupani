@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&fontColour=FFFFFFdesc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
 
 
 <a href="https://www.linkedin.com/in/mortadharupani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
