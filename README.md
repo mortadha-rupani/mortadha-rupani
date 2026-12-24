@@ -73,37 +73,6 @@ I'm a final-year electronics and computer engineering student who likes taking a
 | **What** | A battery-powered ESP32-S3 sensor unit measuring soil moisture, light, temperature and humidity, sending data wirelessly to a separate processing board |
 | **Tools** | ESP32-S3, KiCad (custom sensor-unit PCB) |
 
-## 💼 Experience
-
-**Electrical Engineer** · Leeds Gryphon Racing, University of Leeds · *Feb 2026 – Present*
-- Crimped high-voltage accumulator wiring onto Molex pins and connected it to the battery with careful polarity checks, working to Formula Student EV safety requirements
-- Improved 2-layer PCB designs, then assembled, soldered and troubleshot prototypes
-
-**Summer Intern** · University of Leeds Faculty of Engineering and Physical Sciences · *Jun – Aug 2026*
-- Improved the Electronic Circuits module for 200+ students by integrating Möbius and LTspice and developing custom PCB resources
-- Produced instructional videos and interactive 3D models from student feedback
-
-**Electrical Systems Intern** · South Wings Interiors LLC, Dubai · *Jun – Jul 2025*
-- Interpreted load schedules and power layouts, designed reflected ceiling plans, and coordinated fire alarm and sprinkler layouts to Dubai Civil Defence regulations
-
-**Engineering Trainee** · American University of Sharjah · *May – Jul 2023*
-- Completed mechanical, chemical and industrial engineering bootcamps, including CNC machining and programming robots for manufacturing tasks
-
-## 🤝 Leadership
-
-| Role | Highlights |
-|---|---|
-| **Treasurer**, ShockSoc (Leeds electronics & electrical engineering society) · *Jul 2026 – Present* | Manage a £2,000 budget, secure sponsorship, and meet monthly with the IET West Yorkshire Local Network |
-| **Sports Secretary**, ShockSoc · *Sep 2025 – Jul 2026* | Ran the Robot Fighting League for 250+ spectators, including live logistics and safety protocols |
-
-## 📚 Currently
-
-```yaml
-building:  Wireless plant-care sensor system (final-year project)
-learning:  Siemens PLC and TIA Portal Essentials
-focus:     Embedded systems, PCB design, electrical safety
-```
-
 ## 📫 Connect With Me
 
 <a href="https://www.linkedin.com/in/mortadharupani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
