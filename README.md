@@ -38,5 +38,3 @@ Final-year **BEng Electronics and Computer Engineering** student at the **Univer
 
 ## Education
 **University of Leeds**, BEng Electronics and Computer Engineering (2024 to 2027). Year 2 average: 73%.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180/>
