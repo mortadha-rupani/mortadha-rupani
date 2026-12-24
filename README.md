@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&fontColour=FFFFFFdesc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=220&section=header&text=Mortadha%20Rupani&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Embedded%20Firmware%20%7C%20PCB%20Design%20%7C%20FPGA&descSize=22&descAlignY=60" alt="Mortadha Rupani banner" width="100%">
 
 
 <a href="https://www.linkedin.com/in/mortadharupani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -80,6 +80,6 @@ I'm a final-year electronics and computer engineering student who likes taking a
 
 *Designed on the board, proven on the bench.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=100&section=footer" alt="footer" width="100%">
 
 </div>
