@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=220&section=header&text=Mortadha%20Rupani&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Embedded%20Firmware%20%7C%20PCB%20Design%20%7C%20FPGA&descSize=22&descAlignY=60" alt="Mortadha Rupani banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=220&section=header&text=Mortadha%20Rupani&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Embedded%20Firmware%20%7C%20PCB%20Design%20%7C%20FPGA&descSize=20&descAlignY=50" alt="Mortadha Rupani banner" width="100%">
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/B.ENG-ELECTRONICS_AND_COMPUTER_ENGINEERING-0077FF?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=555555" alt="Degree">
-<img src="https://img.shields.io/badge/UNIVERSITY-UNI_OF_LEEDS-00A8B5?style=for-the-badge&labelColor=000000" alt="University">
+<img src="https://img.shields.io/badge/UNIVERSITY-UNI_OF_LEEDS-00A8B5?style=for-the-badge&labelColor=555555" alt="University">
 <img src="https://img.shields.io/badge/LOCATION-LEEDS,_UK-00C853?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=555555" alt="Location">
 
 </div>
