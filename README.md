@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=220&section=header&text=Mortadha%20Rupani&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Embedded%20Firmware%20%7C%20PCB%20Design%20%7C%20FPGA&descSize=20&descAlignY=50" alt="Mortadha Rupani banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=250&section=header&text=Mortadha%20Rupani&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Embedded%20Firmware%20%7C%20PCB%20Design%20%7C%20FPGA&descSize=20&descAlignY=60" alt="Mortadha Rupani banner" width="100%">
 
 <div align="center">
 
