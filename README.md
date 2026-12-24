@@ -1,6 +1,6 @@
 <div align="center">
 
-[<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">](https://capsule-render.vercel.app/api?type=waving&height=316&color=gradient&section=header&reversal=false&text=Mortadha+Rupani&textBg=false&fontSize=70&fontAlign=50&fontAlignY=35&animation=fadeIn&rotate=0&stroke=0%3A0077FF%2C100%3A00C853&strokeWidth=13&desc=Embedded+Firmware+%7C+PCB+Design+%7C+FPGA&descSize=22&descAlign=50&descAlignY=55)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C853&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
 
 
 <a href="https://www.linkedin.com/in/mortadharupani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
