@@ -1,12 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">
+[<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Mortadha%20Rupani&fontSize=50&fontAlignY=38&desc=Electronics%20and%20Computer%20Engineering&descAlignY=58" alt="Mortadha Rupani banner" width="100%">](https://capsule-render.vercel.app/api?type=waving&height=316&color=gradient&section=header&reversal=false&text=Mortadha+Rupani&textBg=false&fontSize=70&fontAlign=50&fontAlignY=35&animation=fadeIn&rotate=0&stroke=0%3A0077FF%2C100%3A00C853&strokeWidth=13&desc=Embedded+Firmware+%7C+PCB+Design+%7C+FPGA&descSize=22&descAlign=50&descAlignY=55)
 
-<a href="https://github.com/mortadha-rupani">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=314CB0&center=true&vCenter=true&width=620&lines=Embedded+firmware+%7C+PCB+design+%7C+FPGA;Building+hardware+that+works+on+the+bench" alt="Typing animation">
-</a>
-
-<br>
 
 <a href="https://www.linkedin.com/in/mortadharupani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:mortadharupaniwork@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -34,7 +29,7 @@ I'm a final-year electronics and computer engineering student who likes taking a
 ![Electrical](https://img.shields.io/badge/Graduate_roles-Electrical_and_Power-2EA44F?style=flat-square)
 ![From](https://img.shields.io/badge/Available-From_summer_2027-orange?style=flat-square)
 
-## 🛠️ Tech Stack
+## 🛠️ My Toolkit
 
 | Area | Tools |
 |---|---|
@@ -53,14 +48,14 @@ I'm a final-year electronics and computer engineering student who likes taking a
 | **Tools** | KiCad 9, op-amp filter design, ±12 V power supply |
 | **Result** | 2-layer board with 0 ERC errors and 0 DRC violations, demonstrated working with music |
 
-### 🎙️ Edge-Based Keyword Spotting Emergency Beacon
+### 🎙️ [Edge-Based Keyword Spotting Emergency Beacon](https://github.com/mortadha-rupani/Keyword-Spotting-Emergency-Beacon)
 | | |
 |---|---|
 | **What** | An ESP32S3 that recognises a spoken keyword on-device and sends a wireless alert |
 | **Tools** | C/C++ firmware, TinyML, I2S audio capture, MFCC features, BLE GATT server |
 | **Result** | 91.7% validation accuracy |
 
-### 🚦 Traffic Light Controller on DE10-Lite FPGA
+### 🚦 [Traffic Light Controller on DE10-Lite FPGA](https://github.com/mortadha-rupani/Traffic-Light-Controlled-DE10-Lite-FPGA)
 | | |
 |---|---|
 | **What** | A 4-state FSM traffic light controller with a pedestrian crossing |
