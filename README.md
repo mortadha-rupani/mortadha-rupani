@@ -5,7 +5,7 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/B.ENG-ELECTRONICS_AND_COMPUTER_ENGINEERING-0077FF?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=555555" alt="Degree">
-<img src="https://img.shields.io/badge/UNIVERSITY-UNI_OF_LEEDS-00A8B5?style=for-the-badge&labelColor=555555" alt="University">
+<img src="https://img.shields.io/badge/UNIVERSITY-UNI_OF_LEEDS-00A8B5?style=for-the-badge&labelColor=000000" alt="University">
 <img src="https://img.shields.io/badge/LOCATION-LEEDS,_UK-00C853?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=555555" alt="Location">
 
 </div>
